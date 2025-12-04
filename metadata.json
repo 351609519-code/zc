@@ -1,0 +1,7 @@
+{
+  "name": "NutriTrack AI",
+  "description": "An intelligent nutrition tracker that calculates daily nutrient intake from text descriptions or food photos using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
